@@ -96,6 +96,16 @@
         </div>
     </div>
     
-    <script src="script.js"></script>
+    <!-- Load appropriate script based on platform -->
+    <script>
+        // Detect if running in Capacitor (mobile) or Electron (desktop)
+        if (window.Capacitor || window.cordova) {
+            // Mobile version
+            document.write('<script src="script-mobile.js"><\/script>');
+        } else {
+            // Desktop/Web version
+            document.write('<script src="script.js"><\/script>');
+        }
+    </script>
 </body>
 </html>
