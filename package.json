@@ -1,0 +1,22 @@
+{
+  "name": "kawaii-pomodoro-timer",
+  "version": "1.0.0",
+  "description": "A super cute Pomodoro timer app with kawaii aesthetics",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000 || python -m SimpleHTTPServer 8000",
+    "serve": "npx http-server -p 8000"
+  },
+  "keywords": [
+    "pomodoro",
+    "timer",
+    "cute",
+    "kawaii",
+    "productivity"
+  ],
+  "author": "Made with love",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
